@@ -1,0 +1,13 @@
+87446e94b733c08578e6023273f771e0 *DESCRIPTION
+f06b1685faaf80086263d9be79889ddb *NAMESPACE
+3379da0293215fb5614a54010b11cff4 *R/joinless.R
+55b954df7b0a7946d6429ebf364a72a4 *R/joinless_multiple.R
+4930f17baf7c6ba363eab248f25547b4 *R/missing_helpers.R
+0e28f028c61fda3ab640821d33417b27 *R/relation_infer.R
+4da32ecd733c2692a7b22e8098e7a74c *R/sample_size_auto.R
+7c95c91282044f965db157a181a801bd *README.md
+090f1071da01793fee431cebbd7669f0 *man/joinless.Rd
+671665de7b387c5f87b083d00cb5ab08 *man/joinless_multiple.Rd
+15acdee0541585d701a1af39ca8163e6 *tests/testthat.R
+b5b6e5020cb5a6c83a240bbde98201be *tests/testthat/test-joinless.R
+3b05325143522b35600c7cb3af4b0a36 *tests/testthat/test-joinless_multiple.R
